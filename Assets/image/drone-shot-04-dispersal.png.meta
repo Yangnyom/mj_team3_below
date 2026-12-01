@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 751a89eba41b74e468648613ef14c6f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 748519012520561307
+    second: drone-shot-04-dispersal_0
+  - first:
+      213: 5142064464418700857
+    second: drone-shot-04-dispersal_1
+  - first:
+      213: 6272285980384108711
+    second: drone-shot-04-dispersal_2
+  - first:
+      213: 8907371814441324369
+    second: drone-shot-04-dispersal_3
+  - first:
+      213: -1165347601544264263
+    second: drone-shot-04-dispersal_4
+  - first:
+      213: 755650340380373284
+    second: drone-shot-04-dispersal_5
+  - first:
+      213: 8361176292684761207
+    second: drone-shot-04-dispersal_6
+  - first:
+      213: 4900237001647922131
+    second: drone-shot-04-dispersal_7
+  - first:
+      213: 7255571218579559424
+    second: drone-shot-04-dispersal_8
+  - first:
+      213: -3662247391356266981
+    second: drone-shot-04-dispersal_9
+  - first:
+      213: -7350751659852588889
+    second: drone-shot-04-dispersal_10
+  - first:
+      213: 9037714581377826783
+    second: drone-shot-04-dispersal_11
+  - first:
+      213: -9145304045557787486
+    second: drone-shot-04-dispersal_12
+  - first:
+      213: -636691825295389411
+    second: drone-shot-04-dispersal_13
+  - first:
+      213: 4019415580427676317
+    second: drone-shot-04-dispersal_14
+  - first:
+      213: -1221833839789089947
+    second: drone-shot-04-dispersal_15
+  - first:
+      213: 839669373772846037
+    second: drone-shot-04-dispersal_16
+  - first:
+      213: 2990167037147432573
+    second: drone-shot-04-dispersal_17
+  - first:
+      213: -8985199593473022809
+    second: drone-shot-04-dispersal_18
+  - first:
+      213: -9149857830308204554
+    second: drone-shot-04-dispersal_19
+  - first:
+      213: 4014182785271345811
+    second: drone-shot-04-dispersal_20
+  - first:
+      213: 1396463553886593194
+    second: drone-shot-04-dispersal_21
+  - first:
+      213: -403829204838004817
+    second: drone-shot-04-dispersal_22
+  - first:
+      213: -4591064617804101247
+    second: drone-shot-04-dispersal_23
+  - first:
+      213: 7343443489594478114
+    second: drone-shot-04-dispersal_24
+  - first:
+      213: -7453320014517834904
+    second: drone-shot-04-dispersal_25
+  - first:
+      213: -2458400127609512334
+    second: drone-shot-04-dispersal_26
+  - first:
+      213: -7981261861371088919
+    second: drone-shot-04-dispersal_27
+  - first:
+      213: -7113809257173964589
+    second: drone-shot-04-dispersal_28
+  - first:
+      213: 2979628762846140248
+    second: drone-shot-04-dispersal_29
+  - first:
+      213: -533387880034856943
+    second: drone-shot-04-dispersal_30
+  - first:
+      213: 805077927372944624
+    second: drone-shot-04-dispersal_31
+  - first:
+      213: -6842651178893799871
+    second: drone-shot-04-dispersal_32
+  - first:
+      213: 3414223457740455894
+    second: drone-shot-04-dispersal_33
+  - first:
+      213: 5431035482801636082
+    second: drone-shot-04-dispersal_34
+  - first:
+      213: 4002450344700583457
+    second: drone-shot-04-dispersal_35
+  - first:
+      213: 5383060453864100257
+    second: drone-shot-04-dispersal_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 92
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a0ae87316436a00800000000000000
+      internalID: 748519012520561307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 344
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ef5d5f2684c5740800000000000000
+      internalID: 5142064464418700857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 358
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0257efdd2ab0750800000000000000
+      internalID: 6272285980384108711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_3
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 254
+        width: 164
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f0a12d8775d9b70800000000000000
+      internalID: 8907371814441324369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 367
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5c91ad78ad3dfe0800000000000000
+      internalID: -1165347601544264263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_5
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 358
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42176c02bfb9c7a00800000000000000
+      internalID: 755650340380373284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_6
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 344
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77884ede98dd80470800000000000000
+      internalID: 8361176292684761207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 343
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db13762793210440800000000000000
+      internalID: 4900237001647922131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_8
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 360
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0049bf5e497f0b460800000000000000
+      internalID: 7255571218579559424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_9
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 296
+        width: 42
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16db96a6651d2dc0800000000000000
+      internalID: -3662247391356266981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_10
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 332
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a89f52bf42ecf990800000000000000
+      internalID: -7350751659852588889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_11
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 318
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfb46427896c6d70800000000000000
+      internalID: 9037714581377826783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_12
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 312
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4d599ac6a551180800000000000000
+      internalID: -9145304045557787486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 15
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d8fd188240a27f0800000000000000
+      internalID: -636691825295389411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_14
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 148
+        width: 141
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9aef04bc25d7c730800000000000000
+      internalID: 4019415580427676317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_15
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 292
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bd1d4a89c2b0fe0800000000000000
+      internalID: -1221833839789089947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_16
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 301
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d35180c8da17ab00800000000000000
+      internalID: 839669373772846037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_17
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 280
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d764144e3153f7920800000000000000
+      internalID: 2990167037147432573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_18
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 188
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a46e0b43982e4380800000000000000
+      internalID: -8985199593473022809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_19
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 218
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff272708cc250180800000000000000
+      internalID: -9149857830308204554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_20
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 204
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3923693a9fd35b730800000000000000
+      internalID: 4014182785271345811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_21
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 214
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0a037143c316310800000000000000
+      internalID: 1396463553886593194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_22
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 165
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7c3bf4a7f456af0800000000000000
+      internalID: -403829204838004817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_23
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 216
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1890ceafd034940c0800000000000000
+      internalID: -4591064617804101247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_24
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 228
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e0f6152f629e560800000000000000
+      internalID: 7343443489594478114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_25
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 167
+        width: 86
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bea59afec709890800000000000000
+      internalID: -7453320014517834904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_26
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 103
+        width: 46
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e5f0eeb1202edd0800000000000000
+      internalID: -2458400127609512334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_27
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 93
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef6a95af9cdc3190800000000000000
+      internalID: -7981261861371088919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_28
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 59
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8a242db2ca64d90800000000000000
+      internalID: -7113809257173964589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_29
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 0
+        width: 100
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8571bf3b294c95920800000000000000
+      internalID: 2979628762846140248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_30
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 0
+        width: 52
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11016039c860998f0800000000000000
+      internalID: -533387880034856943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_31
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 89
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f472950c163c2b00800000000000000
+      internalID: 805077927372944624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_32
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 7
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e8028b1050a01a0800000000000000
+      internalID: -6842651178893799871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_33
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 11
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dffc6e3522c16f20800000000000000
+      internalID: 3414223457740455894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_34
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f20fea2ff9ee5b40800000000000000
+      internalID: 5431035482801636082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_35
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 7
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e9403f16f8b8730800000000000000
+      internalID: 4002450344700583457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-04-dispersal_36
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 0
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1d50d46f874ba40800000000000000
+      internalID: 5383060453864100257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      drone-shot-04-dispersal_0: 748519012520561307
+      drone-shot-04-dispersal_1: 5142064464418700857
+      drone-shot-04-dispersal_10: -7350751659852588889
+      drone-shot-04-dispersal_11: 9037714581377826783
+      drone-shot-04-dispersal_12: -9145304045557787486
+      drone-shot-04-dispersal_13: -636691825295389411
+      drone-shot-04-dispersal_14: 4019415580427676317
+      drone-shot-04-dispersal_15: -1221833839789089947
+      drone-shot-04-dispersal_16: 839669373772846037
+      drone-shot-04-dispersal_17: 2990167037147432573
+      drone-shot-04-dispersal_18: -8985199593473022809
+      drone-shot-04-dispersal_19: -9149857830308204554
+      drone-shot-04-dispersal_2: 6272285980384108711
+      drone-shot-04-dispersal_20: 4014182785271345811
+      drone-shot-04-dispersal_21: 1396463553886593194
+      drone-shot-04-dispersal_22: -403829204838004817
+      drone-shot-04-dispersal_23: -4591064617804101247
+      drone-shot-04-dispersal_24: 7343443489594478114
+      drone-shot-04-dispersal_25: -7453320014517834904
+      drone-shot-04-dispersal_26: -2458400127609512334
+      drone-shot-04-dispersal_27: -7981261861371088919
+      drone-shot-04-dispersal_28: -7113809257173964589
+      drone-shot-04-dispersal_29: 2979628762846140248
+      drone-shot-04-dispersal_3: 8907371814441324369
+      drone-shot-04-dispersal_30: -533387880034856943
+      drone-shot-04-dispersal_31: 805077927372944624
+      drone-shot-04-dispersal_32: -6842651178893799871
+      drone-shot-04-dispersal_33: 3414223457740455894
+      drone-shot-04-dispersal_34: 5431035482801636082
+      drone-shot-04-dispersal_35: 4002450344700583457
+      drone-shot-04-dispersal_36: 5383060453864100257
+      drone-shot-04-dispersal_4: -1165347601544264263
+      drone-shot-04-dispersal_5: 755650340380373284
+      drone-shot-04-dispersal_6: 8361176292684761207
+      drone-shot-04-dispersal_7: 4900237001647922131
+      drone-shot-04-dispersal_8: 7255571218579559424
+      drone-shot-04-dispersal_9: -3662247391356266981
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
