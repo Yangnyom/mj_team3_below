@@ -1,25 +1,16 @@
 fileFormatVersion: 2
-guid: 6c9d4fe1ead2f9e4c9e2cc85a4ff7e86
+guid: 98f058b5b37ae0b41a0dd599322d1d4b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3583009748601765684
-    second: HP_Sheet_0
+      213: 6642497346427815787
+    second: HP_Sheet 1_0
   - first:
-      213: 3279718344114326108
-    second: HP_Sheet_1
+      213: 3376049102619835974
+    second: HP_Sheet 1_1
   - first:
-      213: -6338969771500228817
-    second: HP_Sheet_2
-  - first:
-      213: -3357491145330078653
-    second: HP_Sheet_3
-  - first:
-      213: -4222435084860010074
-    second: HP_Sheet_4
-  - first:
-      213: 3367795959342463273
-    second: HP_Sheet_5
+      213: -5688815902121799454
+    second: HP_Sheet 1_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +106,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: HP_Sheet_0
+      name: HP_Sheet 1_0
       rect:
         serializedVersion: 2
-        x: 10
-        y: 5
-        width: 119
-        height: 107
+        x: 0
+        y: 0
+        width: 640
+        height: 125
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,20 +121,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 43f7b2cf16869b130800000000000000
-      internalID: 3583009748601765684
+      spriteID: b670e43a424ee2c50800000000000000
+      internalID: 6642497346427815787
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Sheet_1
+      name: HP_Sheet 1_1
       rect:
         serializedVersion: 2
-        x: 138
-        y: 5
-        width: 108
-        height: 107
+        x: 385
+        y: 0
+        width: 9
+        height: 5
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,20 +143,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c5a44401576e38d20800000000000000
-      internalID: 3279718344114326108
+      spriteID: 64e7ee195c22ade20800000000000000
+      internalID: 3376049102619835974
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Sheet_2
+      name: HP_Sheet 1_2
       rect:
         serializedVersion: 2
-        x: 248
-        y: 3
-        width: 143
-        height: 123
+        x: 419
+        y: 0
+        width: 12
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,74 +165,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f2f2acff3947708a0800000000000000
-      internalID: -6338969771500228817
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: HP_Sheet_3
-      rect:
-        serializedVersion: 2
-        x: 248
-        y: 73
-        width: 11
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 34cc412979bc761d0800000000000000
-      internalID: -3357491145330078653
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: HP_Sheet_4
-      rect:
-        serializedVersion: 2
-        x: 394
-        y: 7
-        width: 108
-        height: 119
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6a1d5c769a5e665c0800000000000000
-      internalID: -4222435084860010074
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: HP_Sheet_5
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 5
-        width: 123
-        height: 123
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9297a98e490dcbe20800000000000000
-      internalID: 3367795959342463273
+      spriteID: 2e0df61e3144d01b0800000000000000
+      internalID: -5688815902121799454
       vertices: []
       indices: 
       edges: []
@@ -260,12 +185,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      HP_Sheet_0: 3583009748601765684
-      HP_Sheet_1: 3279718344114326108
-      HP_Sheet_2: -6338969771500228817
-      HP_Sheet_3: -3357491145330078653
-      HP_Sheet_4: -4222435084860010074
-      HP_Sheet_5: 3367795959342463273
+      HP_Sheet 1_0: 6642497346427815787
+      HP_Sheet 1_1: 3376049102619835974
+      HP_Sheet 1_2: -5688815902121799454
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
