@@ -18,15 +18,52 @@ public class DroneHP : MonoBehaviour
             heart.sprite = damageFrames[0];
     }
 
-    void OnTriggerEnter2D(Collider2D other)
+    
+private bool IsDamageTarget(Collider2D other)
+{
+    Transform target = other.transform;
+
+    // 현재 오브젝트와 부모 오브젝트의 Tag까지 확인
+    while (target != null)
     {
-        if (other.CompareTag("Obstacle")) TakeDamage();
+        if (target.CompareTag("Obstacle") ||
+            target.CompareTag("Enemy"))
+        {
+            return true;
+        }
+
+        target = target.parent;
     }
 
-    void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Obstacle")) TakeDamage();
-    }
+    return false;
+}
+
+void OnTriggerEnter2D(Collider2D other)
+{
+    if (IsDamageTarget(other))
+        TakeDamage();
+}
+
+void OnCollisionEnter2D(Collision2D collision)
+{
+    if (IsDamageTarget(collision.collider))
+        TakeDamage();
+}
+
+
+void OnTriggerStay2D(Collider2D other)
+{
+    if (IsDamageTarget(other))
+        TakeDamage();
+}
+
+void OnCollisionStay2D(Collision2D collision)
+{
+    if (IsDamageTarget(collision.collider))
+        TakeDamage();
+}
+
+
 
     public void TakeDamage()
     {

@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -21,7 +22,13 @@ public class PlayerMovement_drone : MonoBehaviour
 
     [Header("총알")]
     public Sprite bulletSprite;
-    public float bulletSpeed = 5f;
+    public float bulletSpeed = 20f;
+
+    [Header("피격 효과")]
+    public Sprite impactSprite;
+    public Sprite dispersalSprite;
+    public float impactDuration = 0.15f;
+    public float dispersalDuration = 0.25f;
 
     [Header("경고 텍스트")]
     public GameObject warningText;
@@ -44,10 +51,12 @@ public class PlayerMovement_drone : MonoBehaviour
 
         if (Keyboard.current != null)
         {
-            if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
+            if (Keyboard.current.aKey.isPressed ||
+                Keyboard.current.leftArrowKey.isPressed)
                 moveInput = -1f;
 
-            if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
+            if (Keyboard.current.dKey.isPressed ||
+                Keyboard.current.rightArrowKey.isPressed)
                 moveInput = 1f;
         }
 
@@ -105,13 +114,11 @@ public class PlayerMovement_drone : MonoBehaviour
             yield break;
 
         isShowingMessage = true;
-
         warningText.SetActive(true);
 
         yield return new WaitForSeconds(2f);
 
         warningText.SetActive(false);
-
         isShowingMessage = false;
     }
 
@@ -130,8 +137,12 @@ public class PlayerMovement_drone : MonoBehaviour
     {
         if (bulletSprite == null) return;
 
-        Vector3 mouseScreenPos = Mouse.current.position.ReadValue();
-        Vector3 mouseWorldPos = Camera.main.ScreenToWorldPoint(mouseScreenPos);
+        Vector3 mouseScreenPos =
+            Mouse.current.position.ReadValue();
+
+        Vector3 mouseWorldPos =
+            Camera.main.ScreenToWorldPoint(mouseScreenPos);
+
         mouseWorldPos.z = 0f;
 
         Vector2 direction =
@@ -142,6 +153,9 @@ public class PlayerMovement_drone : MonoBehaviour
 
         GameObject bullet = new GameObject("Bullet");
         bullet.transform.position = spawnPos;
+
+        // 총알 크기를 기존의 절반으로 축소
+        bullet.transform.localScale = new Vector3(0.5f, 0.5f, 1f);
 
         float angle =
             Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
@@ -160,23 +174,126 @@ public class PlayerMovement_drone : MonoBehaviour
         bulletRb.gravityScale = 0f;
         bulletRb.linearVelocity = direction * bulletSpeed;
 
-        bullet.AddComponent<BoxCollider2D>();
-        bullet.AddComponent<BulletController>();
+        BoxCollider2D bulletCollider =
+    bullet.AddComponent<BoxCollider2D>();
+
+// 드론에 붙어 있는 모든 Collider와 총알의 충돌 무시
+Collider2D[] playerColliders =
+    GetComponentsInChildren<Collider2D>();
+
+foreach (Collider2D playerCollider in playerColliders)
+{
+    Physics2D.IgnoreCollision(
+        bulletCollider,
+        playerCollider
+    );
+}
+
+BulletController controller =
+    bullet.AddComponent<BulletController>();
+
+        controller.Initialize(
+            impactSprite,
+            dispersalSprite,
+            impactDuration,
+            dispersalDuration
+        );
     }
 }
 
 public class BulletController : MonoBehaviour
 {
-    private void OnCollisionEnter2D(Collision2D collision)
+    private SpriteRenderer spriteRenderer;
+    private Rigidbody2D rb;
+    private Collider2D bulletCollider;
+
+    private Sprite impactSprite;
+    private Sprite dispersalSprite;
+
+    private float impactDuration;
+    private float dispersalDuration;
+
+    private bool hasHit = false;
+
+    void Awake()
     {
-        if (collision.gameObject.CompareTag("Player"))
-            return;
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        rb = GetComponent<Rigidbody2D>();
+        bulletCollider = GetComponent<Collider2D>();
+    }
+
+    public void Initialize(
+        Sprite impact,
+        Sprite dispersal,
+        float impactTime,
+        float dispersalTime)
+    {
+        impactSprite = impact;
+        dispersalSprite = dispersal;
+
+        impactDuration = impactTime;
+        dispersalDuration = dispersalTime;
+    }
+
+    
+private void OnCollisionEnter2D(Collision2D collision)
+{
+    if (hasHit)
+        return;
+
+    // 플레이어와의 충돌은 무시
+    if (collision.gameObject.CompareTag("Player"))
+        return;
+    Debug.Log("총알 충돌 대상: " + collision.gameObject.name);
+    hasHit = true;
+
+    // 적과 충돌했는지 확인
+    EnemyHealth enemyHealth =
+        collision.collider.GetComponentInParent<EnemyHealth>();
+
+    // 적이라면 체력 1 감소
+    if (enemyHealth != null)
+    {
+        enemyHealth.TakeDamage(1);
+    }
+
+    // 적이든 다른 오브젝트든 충돌 효과 실행
+    StartCoroutine(PlayHitEffect());
+}
+
+
+    private IEnumerator PlayHitEffect()
+    {
+        // 총알의 움직임과 충돌을 정지
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.simulated = false;
+        }
+
+        if (bulletCollider != null)
+            bulletCollider.enabled = false;
+
+        // 충돌 이미지
+        if (spriteRenderer != null && impactSprite != null)
+        {
+            spriteRenderer.sprite = impactSprite;
+            yield return new WaitForSeconds(impactDuration);
+        }
+
+        // 에너지 분산 이미지
+        if (spriteRenderer != null && dispersalSprite != null)
+        {
+            spriteRenderer.sprite = dispersalSprite;
+            yield return new WaitForSeconds(dispersalDuration);
+        }
 
         Destroy(gameObject);
     }
 
     private void OnBecameInvisible()
     {
-        Destroy(gameObject);
+        if (!hasHit)
+            Destroy(gameObject);
     }
 }
