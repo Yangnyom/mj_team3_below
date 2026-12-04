@@ -55,6 +55,7 @@ public class WorldIntroController : MonoBehaviour
                 spacePromptText.text =
                     "건너뛰는 중... " + progress + "%";
 
+                // 스페이스바 2초간 누르면 다음 장면
                 if (spaceHoldTimer >= skipHoldTime)
                 {
                     waitForSpaceRelease = true;
@@ -113,7 +114,7 @@ public class WorldIntroController : MonoBehaviour
 
         subtitleText.text = "";
 
-        // 한 글자씩 순서대로 추가
+        // 한 글자씩 자막 출력
         foreach (char letter in fullText)
         {
             subtitleText.text += letter;
@@ -123,19 +124,28 @@ public class WorldIntroController : MonoBehaviour
             );
         }
 
-        // 자막 출력 완료
         isTyping = false;
         canAdvance = true;
         spaceHoldTimer = 0f;
 
-        spacePromptText.text =
-            "SPACE를 눌러 계속하기";
+        // 마지막 장면 안내 메시지
+        if (currentIndex == backgroundImages.Length - 1)
+        {
+            spacePromptText.text =
+                "SPACE를 눌러 로비로 이동";
+        }
+        else
+        {
+            spacePromptText.text =
+                "SPACE를 눌러 계속하기";
+        }
     }
 
     void NextScene()
     {
         StopAllCoroutines();
 
+        // 다음 세계관 소개 장면으로 이동
         if (currentIndex < backgroundImages.Length - 1)
         {
             currentIndex++;
@@ -143,7 +153,8 @@ public class WorldIntroController : MonoBehaviour
         }
         else
         {
-            SceneManager.LoadScene("TitleScene");
+            // 마지막 장면 종료 후 로비로 이동
+            SceneManager.LoadScene("Lobby");
         }
     }
 }
