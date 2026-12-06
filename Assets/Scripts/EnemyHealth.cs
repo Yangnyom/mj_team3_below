@@ -1,10 +1,14 @@
-
 using UnityEngine;
 
 public class EnemyHealth : MonoBehaviour
 {
+    public bool dropItem = false;
     public int maxHealth = 3;
     private int currentHealth;
+
+    [Header("아이템 드롭")]
+    public GameObject itemPrefab;
+    public Transform itemSpawnPoint;
 
     void Awake()
     {
@@ -22,6 +26,13 @@ public class EnemyHealth : MonoBehaviour
 
         if (currentHealth <= 0)
         {
+            if (dropItem)
+            {
+                Instantiate(itemPrefab,
+                            itemSpawnPoint.position,
+                            Quaternion.identity);
+            }
+
             Destroy(gameObject);
         }
     }

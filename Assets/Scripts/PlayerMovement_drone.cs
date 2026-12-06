@@ -2,7 +2,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
-
+using TMPro;
 public class PlayerMovement_drone : MonoBehaviour
 {
     private Rigidbody2D rb;
@@ -30,11 +30,17 @@ public class PlayerMovement_drone : MonoBehaviour
     public float impactDuration = 0.15f;
     public float dispersalDuration = 0.25f;
 
-    [Header("경고 텍스트")]
+   [Header("경고 텍스트")]
     public GameObject warningText;
-
+    public TMP_Text warningTextComponent;
     private bool isShowingMessage = false;
     private float moveInput;
+    
+    [Header("절벽 등반")]
+    public Transform cliffTopPoint;
+
+    private bool nearCliff = false;
+
 
     void Start()
     {
@@ -106,6 +112,17 @@ public class PlayerMovement_drone : MonoBehaviour
             pos.y = maxY;
 
         transform.position = pos;
+        if (nearCliff &&
+            GameManager.hasBattery &&
+            Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            maxY = 100f;
+            minX = -100f;
+            Camera.main.GetComponent<CameraFollow>().minX = -100f;
+            transform.position = cliffTopPoint.position;
+
+            Debug.Log("절벽 등반 완료");
+        }
     }
 
     private IEnumerator ShowWarning()
@@ -114,22 +131,50 @@ public class PlayerMovement_drone : MonoBehaviour
             yield break;
 
         isShowingMessage = true;
+
+        TMP_Text textComponent = warningText.GetComponent<TMP_Text>();
+
+        if (textComponent != null)
+        {
+            if (GameManager.hasBattery)
+            {
+                textComponent.text = "Press E to climb the cliff";
+            }
+            else
+            {
+                textComponent.text = "You cannot climb the cliff now";
+            }
+        }
+
         warningText.SetActive(true);
 
         yield return new WaitForSeconds(2f);
 
         warningText.SetActive(false);
+
         isShowingMessage = false;
     }
+
+
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("BlockedArea"))
         {
+            nearCliff = true;
+
             if (!isShowingMessage)
             {
                 StartCoroutine(ShowWarning());
             }
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("BlockedArea"))
+        {
+            nearCliff = false;
         }
     }
 
@@ -139,6 +184,7 @@ public class PlayerMovement_drone : MonoBehaviour
 
         Vector3 mouseScreenPos =
             Mouse.current.position.ReadValue();
+            
 
         Vector3 mouseWorldPos =
             Camera.main.ScreenToWorldPoint(mouseScreenPos);

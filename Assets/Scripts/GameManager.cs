@@ -4,18 +4,19 @@ using System.Collections;
 
 public class GameManager : MonoBehaviour
 {
-    [Header("È­¸é ¾ÏÀü¿ë ÆäÀÌµå ÆÐ³Î")]
+    [Header("È­ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Ìµï¿½ ï¿½Ð³ï¿½")]
     public GameObject fadePanel;
     public float fadeDuration = 1.0f;
+    public static bool hasBattery = false;
 
     void Start()
     {
-        // °ÔÀÓ ¾ÀÀÌ Ã³À½ ½ÃÀÛµÉ ¶§ °ËÀº È­¸é ÆÐ³Î ²ô±â
+        // ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ Ã³ï¿½ï¿½ ï¿½ï¿½ï¿½Ûµï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ È­ï¿½ï¿½ ï¿½Ð³ï¿½ ï¿½ï¿½ï¿½ï¿½
         if (fadePanel != null)
             fadePanel.SetActive(false);
     }
 
-    // µå·Ð Å½Çè È­¸éÀ» ½ÃÀÛÇÒ ¶§ È£ÃâÇÏ´Â ÇÔ¼ö
+    // ï¿½ï¿½ï¿½ Å½ï¿½ï¿½ È­ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ È£ï¿½ï¿½ï¿½Ï´ï¿½ ï¿½Ô¼ï¿½
     public void StartDroneExploration()
     {
         StartCoroutine(FadeAndStartRoutine());
@@ -30,7 +31,7 @@ public class GameManager : MonoBehaviour
             Color color = panelImage.color;
             float elapsedTime = 0f;
 
-            // È­¸éÀÌ ¼­¼­È÷ °ËÀº»öÀ¸·Î º¯ÇÔ
+            // È­ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
             while (elapsedTime < fadeDuration)
             {
                 elapsedTime += Time.deltaTime;
@@ -40,7 +41,7 @@ public class GameManager : MonoBehaviour
             }
         }
 
-        // ¿©±â¿¡ µå·Ð Å½Çè HUD³ª µå·Ð Á¶ÀÛ ½Ã½ºÅÛÀ» È°¼ºÈ­ÇÏ´Â ÄÚµå¸¦ ³ÖÀ¸¸é µË´Ï´Ù.
-        Debug.Log("µå·Ð Å½Çè È­¸é ÀüÈ¯ ¿Ï·á!");
+        // ï¿½ï¿½ï¿½â¿¡ ï¿½ï¿½ï¿½ Å½ï¿½ï¿½ HUDï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½Ã½ï¿½ï¿½ï¿½ï¿½ï¿½ È°ï¿½ï¿½È­ï¿½Ï´ï¿½ ï¿½Úµå¸¦ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Ë´Ï´ï¿½.
+        Debug.Log("ï¿½ï¿½ï¿½ Å½ï¿½ï¿½ È­ï¿½ï¿½ ï¿½ï¿½È¯ ï¿½Ï·ï¿½!");
     }
 }
