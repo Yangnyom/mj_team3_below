@@ -30,9 +30,9 @@ public class RescueSignal : MonoBehaviour {
         var sr=GetComponent<SpriteRenderer>(); sr.sprite=LoadArt("Tower",new Vector2(.5f,0)); sr.transform.localScale=Vector3.one; sr.sortingOrder=20;
         var tower=sr.sprite; if(tower!=null) { float scale=10.8f/tower.bounds.size.y; var child=new GameObject("Tower Artwork"); child.transform.SetParent(transform,false); child.transform.localPosition=new Vector3(0,GroundY()-transform.position.y,0); child.transform.localScale=Vector3.one*scale; var r=child.AddComponent<SpriteRenderer>(); r.sprite=tower; r.sortingOrder=20; sr.enabled=false; }
         Barrier("Summit_Rubble_1","LowBarrier",-23f,4.5f,6.0f);
-        Barrier("Summit_Rubble_2","HighBarrier",-31f,8.5f,6.0f);
-        Barrier("Summit_Rubble_3","LowBarrier",-39f,5.4f,6.0f);
-        Spawn("Zyra",-26.5f,26.6f); Spawn("Voidgrub",-34.5f,35.5f); Spawn("Zyra",-42.5f,26.6f);
+        Barrier("Summit_Rubble_2","HighBarrier",-33f,8.5f,6.0f);
+        Barrier("Summit_Rubble_3","LowBarrier",-43f,5.4f,6.0f);
+        Spawn("Zyra",-28f,26.6f); Spawn("Voidgrub",-38f,35.5f); Spawn("Zyra",-48f,26.6f);
     }
     Sprite LoadArt(string name,Vector2 pivot) { var tex=Resources.Load<Texture2D>("DronePolish/"+name); if(tex==null)return null; tex.filterMode=FilterMode.Point; return Sprite.Create(tex,new Rect(0,0,tex.width,tex.height),pivot,100); }
     float GroundY() { var platform=GameObject.Find("Summit_RockPlatform"); var c=platform!=null?platform.GetComponent<Collider2D>():null; return c!=null?c.bounds.max.y-.04f:25.235f; }

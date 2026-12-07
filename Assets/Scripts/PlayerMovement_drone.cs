@@ -242,7 +242,7 @@ public class PlayerMovement_drone : MonoBehaviour
                 transform.position = Vector3.MoveTowards(transform.position,target,10f*Time.deltaTime); yield return null;
             }
         }
-        minX = -47f; maxY = 37f; ReachedSummit = true;
+        minX = -57f; maxY = 37f; ReachedSummit = true;
         rb.position = transform.position; rb.simulated = true; climbing = false;
     }
 
