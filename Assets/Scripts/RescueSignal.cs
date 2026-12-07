@@ -36,7 +36,38 @@ public class RescueSignal : MonoBehaviour {
     }
     Sprite LoadArt(string name,Vector2 pivot) { var tex=Resources.Load<Texture2D>("DronePolish/"+name); if(tex==null)return null; tex.filterMode=FilterMode.Point; return Sprite.Create(tex,new Rect(0,0,tex.width,tex.height),pivot,100); }
     float GroundY() { var platform=GameObject.Find("Summit_RockPlatform"); var c=platform!=null?platform.GetComponent<Collider2D>():null; return c!=null?c.bounds.max.y-.04f:25.235f; }
-    void Barrier(string name,string art,float x,float h,float w) { var old=GameObject.Find(name); if(old!=null)old.SetActive(false); var go=new GameObject(name+" New"); go.transform.position=new Vector3(x,GroundY(),-1); var r=go.AddComponent<SpriteRenderer>(); r.sprite=LoadArt(art,new Vector2(.5f,0)); r.sortingOrder=10; if(r.sprite!=null)go.transform.localScale=new Vector3(w/r.sprite.bounds.size.x,h/r.sprite.bounds.size.y,1); var c=go.AddComponent<BoxCollider2D>(); if(r.sprite!=null){c.size=r.sprite.bounds.size;c.offset=r.sprite.bounds.center;} }
+    void Barrier(string name,string art,float x,float h,float w) { var old=GameObject.Find(name); if(old!=null)old.SetActive(false); var go=new GameObject(name+" New"); go.transform.position=new Vector3(x,GroundY(),-1); var r=go.AddComponent<SpriteRenderer>(); r.sprite=LoadArt(art,new Vector2(.5f,0)); r.sortingOrder=10; if(r.sprite!=null)go.transform.localScale=new Vector3(w/r.sprite.bounds.size.x,h/r.sprite.bounds.size.y,1); if(r.sprite!=null) {
+            // Fit a stepped silhouette instead of blocking the entire transparent rectangle.
+            var b=r.sprite.bounds;
+            var tex=r.sprite.texture;
+            const int columns=24;
+            Color32[] pixels=null;
+            try { pixels=tex.GetPixels32(); } catch(UnityException) { }
+            var points=new System.Collections.Generic.List<Vector2>();
+            float left=b.min.x+b.size.x*.04f, right=b.max.x-b.size.x*.04f;
+            points.Add(new Vector2(left,b.min.y));
+            for(int i=0;i<columns;i++) {
+                float a=Mathf.Lerp(left,right,i/(float)columns), d=Mathf.Lerp(left,right,(i+1f)/columns);
+                float top=b.min.y+b.size.y*.85f;
+                if(pixels!=null) {
+                    int x0=Mathf.Clamp(Mathf.FloorToInt((a-b.min.x)/b.size.x*tex.width),0,tex.width-1);
+                    int x1=Mathf.Clamp(Mathf.CeilToInt((d-b.min.x)/b.size.x*tex.width),x0+1,tex.width);
+                    int highest=0;
+                    for(int y=tex.height-1;y>=0;y--) {
+                        bool found=false;
+                        for(int x=x0;x<x1;x++) if(pixels[y*tex.width+x].a>128) { found=true; break; }
+                        if(found) { highest=y+1; break; }
+                    }
+                    top=b.min.y+b.size.y*Mathf.Max(.06f,highest/(float)tex.height);
+                }
+                points.Add(new Vector2(a,top)); points.Add(new Vector2(d,top));
+            }
+            points.Add(new Vector2(right,b.min.y));
+            // Remove repeated vertices at adjacent columns of equal height.
+            for(int i=points.Count-1;i>0;i--) if((points[i]-points[i-1]).sqrMagnitude<1e-10f) points.RemoveAt(i);
+            var c=go.AddComponent<PolygonCollider2D>(); c.pathCount=1; c.SetPath(0,points.ToArray());
+            var material=new PhysicsMaterial2D("Summit smooth collision"); material.friction=0; material.bounciness=0; c.sharedMaterial=material;
+        } }
     void Spawn(string name,float x,float y) { var source=GameObject.Find(name); if(source==null)return; var enemy=Instantiate(source,new Vector3(x,y,-3),source.transform.rotation); enemy.name="Summit "+name; var patrol=enemy.GetComponent<EnemyPatrol>(); if(patrol!=null)patrol.patrolDistance=1.0f; }
     TMP_Text Label(Transform parent,string name,Vector2 pos,Vector2 size,float fontSize) {
         var go = new GameObject(name,typeof(RectTransform),typeof(TextMeshProUGUI)); go.transform.SetParent(parent,false);
