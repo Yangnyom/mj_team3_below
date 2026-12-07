@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 80e431fa06f78af429698113f744a112
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6204125309095671717
+    second: drone-shot-01_0
+  - first:
+      213: 57452914428111112
+    second: drone-shot-01_1
+  - first:
+      213: -234850926304742068
+    second: drone-shot-01_2
+  - first:
+      213: 3788241525143887740
+    second: drone-shot-01_3
+  - first:
+      213: -4584399796962129448
+    second: drone-shot-01_4
+  - first:
+      213: 374390583648278151
+    second: drone-shot-01_5
+  - first:
+      213: -1084440297163088355
+    second: drone-shot-01_6
+  - first:
+      213: 378267766587092912
+    second: drone-shot-01_7
+  - first:
+      213: 7856577808850252086
+    second: drone-shot-01_8
+  - first:
+      213: 5632262091591389423
+    second: drone-shot-01_9
+  - first:
+      213: -672254988295058758
+    second: drone-shot-01_10
+  - first:
+      213: -2891345929355392072
+    second: drone-shot-01_11
+  - first:
+      213: -4374297559083071537
+    second: drone-shot-01_12
+  - first:
+      213: 6747467351902979438
+    second: drone-shot-01_13
+  - first:
+      213: 505831573859985479
+    second: drone-shot-01_14
+  - first:
+      213: -1292702642454064565
+    second: drone-shot-01_15
+  - first:
+      213: -7471064227870358556
+    second: drone-shot-01_16
+  - first:
+      213: -2458060243517445032
+    second: drone-shot-01_17
+  - first:
+      213: 5883523982426135384
+    second: drone-shot-01_18
+  - first:
+      213: 8932951820569786101
+    second: drone-shot-01_19
+  - first:
+      213: 3436842537349620441
+    second: drone-shot-01_20
+  - first:
+      213: -2034023809191941393
+    second: drone-shot-01_21
+  - first:
+      213: 3411348989503798693
+    second: drone-shot-01_22
+  - first:
+      213: -7953341128226604461
+    second: drone-shot-01_23
+  - first:
+      213: 1714422022222367252
+    second: drone-shot-01_24
+  - first:
+      213: -2368444082802751261
+    second: drone-shot-01_25
+  - first:
+      213: -4328149408736004353
+    second: drone-shot-01_26
+  - first:
+      213: 6147796336900240794
+    second: drone-shot-01_27
+  - first:
+      213: -685703426815577757
+    second: drone-shot-01_28
+  - first:
+      213: -543251174679977458
+    second: drone-shot-01_29
+  - first:
+      213: -2193243807418374268
+    second: drone-shot-01_30
+  - first:
+      213: -4995304028430776594
+    second: drone-shot-01_31
+  - first:
+      213: -8966587896243530783
+    second: drone-shot-01_32
+  - first:
+      213: 673832408271426951
+    second: drone-shot-01_33
+  - first:
+      213: -7061713777032832133
+    second: drone-shot-01_34
+  - first:
+      213: -1178656082758573654
+    second: drone-shot-01_35
+  - first:
+      213: -5989570173495592466
+    second: drone-shot-01_36
+  - first:
+      213: -3621566367333300239
+    second: drone-shot-01_37
+  - first:
+      213: -985271736606939426
+    second: drone-shot-01_38
+  - first:
+      213: 7404644488328584057
+    second: drone-shot-01_39
+  - first:
+      213: -324451614595428108
+    second: drone-shot-01_40
+  - first:
+      213: 7056894572698405603
+    second: drone-shot-01_41
+  - first:
+      213: 1366099522752789469
+    second: drone-shot-01_42
+  - first:
+      213: 2330012638498071625
+    second: drone-shot-01_43
+  - first:
+      213: 2179440220022221979
+    second: drone-shot-01_44
+  - first:
+      213: 3098388146840685224
+    second: drone-shot-01_45
+  - first:
+      213: 5451541757090388986
+    second: drone-shot-01_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: drone-shot-01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 297
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b588759f6e486e9a0800000000000000
+      internalID: -6204125309095671717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 343
+        width: 86
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8096ccb0f1d1cc000800000000000000
+      internalID: 57452914428111112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_2
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 146
+        width: 112
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c453f6aa354adbcf0800000000000000
+      internalID: -234850926304742068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_3
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 319
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fd59d9899829430800000000000000
+      internalID: 3788241525143887740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_4
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 266
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d903b18ca0f060c0800000000000000
+      internalID: -4584399796962129448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_5
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 303
+        width: 76
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7865b91904a123500800000000000000
+      internalID: 374390583648278151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 319
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e997b9b4b43f0f0800000000000000
+      internalID: -1084440297163088355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_7
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 329
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf67619780ef3500800000000000000
+      internalID: 378267766587092912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_8
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 291
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6317cb624eb280d60800000000000000
+      internalID: 7856577808850252086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 325
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe014330880d92e40800000000000000
+      internalID: 5632262091591389423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_10
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 338
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba403066ababa6f0800000000000000
+      internalID: -672254988295058758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_11
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 337
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb000e3230efd7d0800000000000000
+      internalID: -2891345929355392072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_12
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 299
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7cef8cb8f5b43c0800000000000000
+      internalID: -4374297559083071537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_13
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 329
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6509b39ec1d3ad50800000000000000
+      internalID: 6747467351902979438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_14
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 321
+        width: 58
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748e91ce223150700800000000000000
+      internalID: 505831573859985479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_15
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 291
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b421154bbc56f0ee0800000000000000
+      internalID: -1292702642454064565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_16
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 321
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3c8ab0ba2715890800000000000000
+      internalID: -7471064227870358556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_17
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 307
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ce1ac5b3733edd0800000000000000
+      internalID: -2458060243517445032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_18
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 290
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b5008c3e976a150800000000000000
+      internalID: 5883523982426135384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_19
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 289
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6bdbc1a5838fb70800000000000000
+      internalID: 8932951820569786101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_20
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 291
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d22dab141e12bf20800000000000000
+      internalID: 3436842537349620441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_21
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 259
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea6d6c4f12b5c3e0800000000000000
+      internalID: -2034023809191941393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_22
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 208
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adf244f4db875f20800000000000000
+      internalID: 3411348989503798693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_23
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 240
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a7c8ae16e00a190800000000000000
+      internalID: -7953341128226604461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_24
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 228
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41acbadeeb9dac710800000000000000
+      internalID: 1714422022222367252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 229
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e88a2eb7a8912fd0800000000000000
+      internalID: -2368444082802751261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 178
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff639755b035fe3c0800000000000000
+      internalID: -4328149408736004353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_27
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 192
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95f26c223c515550800000000000000
+      internalID: 6147796336900240794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_28
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 84
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361b367cd54eb76f0800000000000000
+      internalID: -685703426815577757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_29
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 129
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02e2655febf578f0800000000000000
+      internalID: -543251174679977458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 85
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487a001a0680091e0800000000000000
+      internalID: -2193243807418374268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_31
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 66
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee64e40d37d1daab0800000000000000
+      internalID: -4995304028430776594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_32
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 66
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3561db0d7409380800000000000000
+      internalID: -8966587896243530783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_33
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 48
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7851a25510fe95900800000000000000
+      internalID: 673832408271426951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_34
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 17
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bd97efbb0cffd90800000000000000
+      internalID: -7061713777032832133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_35
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 21
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa162da998294afe0800000000000000
+      internalID: -1178656082758573654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_36
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 21
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9358b49a5c0eca0800000000000000
+      internalID: -5989570173495592466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_37
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 0
+        width: 63
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7c898a39c9dbdc0800000000000000
+      internalID: -3621566367333300239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_38
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 34
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6af44639c9352f0800000000000000
+      internalID: -985271736606939426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_39
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 23
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b11ee3ee492c660800000000000000
+      internalID: 7404644488328584057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_40
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 0
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0dc3db9f05f7bf0800000000000000
+      internalID: -324451614595428108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_41
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 23
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea021f89302fe160800000000000000
+      internalID: 7056894572698405603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_42
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 17
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbb28d274c55f210800000000000000
+      internalID: 1366099522752789469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_43
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 0
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94429d7562ed55020800000000000000
+      internalID: 2330012638498071625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_44
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 44
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9caf9b355dee3e10800000000000000
+      internalID: 2179440220022221979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_45
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa48b48a9faffa20800000000000000
+      internalID: 3098388146840685224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-01_46
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 0
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbd4953854c7ab40800000000000000
+      internalID: 5451541757090388986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      drone-shot-01_0: -6204125309095671717
+      drone-shot-01_1: 57452914428111112
+      drone-shot-01_10: -672254988295058758
+      drone-shot-01_11: -2891345929355392072
+      drone-shot-01_12: -4374297559083071537
+      drone-shot-01_13: 6747467351902979438
+      drone-shot-01_14: 505831573859985479
+      drone-shot-01_15: -1292702642454064565
+      drone-shot-01_16: -7471064227870358556
+      drone-shot-01_17: -2458060243517445032
+      drone-shot-01_18: 5883523982426135384
+      drone-shot-01_19: 8932951820569786101
+      drone-shot-01_2: -234850926304742068
+      drone-shot-01_20: 3436842537349620441
+      drone-shot-01_21: -2034023809191941393
+      drone-shot-01_22: 3411348989503798693
+      drone-shot-01_23: -7953341128226604461
+      drone-shot-01_24: 1714422022222367252
+      drone-shot-01_25: -2368444082802751261
+      drone-shot-01_26: -4328149408736004353
+      drone-shot-01_27: 6147796336900240794
+      drone-shot-01_28: -685703426815577757
+      drone-shot-01_29: -543251174679977458
+      drone-shot-01_3: 3788241525143887740
+      drone-shot-01_30: -2193243807418374268
+      drone-shot-01_31: -4995304028430776594
+      drone-shot-01_32: -8966587896243530783
+      drone-shot-01_33: 673832408271426951
+      drone-shot-01_34: -7061713777032832133
+      drone-shot-01_35: -1178656082758573654
+      drone-shot-01_36: -5989570173495592466
+      drone-shot-01_37: -3621566367333300239
+      drone-shot-01_38: -985271736606939426
+      drone-shot-01_39: 7404644488328584057
+      drone-shot-01_4: -4584399796962129448
+      drone-shot-01_40: -324451614595428108
+      drone-shot-01_41: 7056894572698405603
+      drone-shot-01_42: 1366099522752789469
+      drone-shot-01_43: 2330012638498071625
+      drone-shot-01_44: 2179440220022221979
+      drone-shot-01_45: 3098388146840685224
+      drone-shot-01_46: 5451541757090388986
+      drone-shot-01_5: 374390583648278151
+      drone-shot-01_6: -1084440297163088355
+      drone-shot-01_7: 378267766587092912
+      drone-shot-01_8: 7856577808850252086
+      drone-shot-01_9: 5632262091591389423
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

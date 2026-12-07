@@ -8,21 +8,21 @@ public class TitleController : MonoBehaviour
     public string controlSceneName = "ControlScene";
     public string worldIntroSceneName = "WorldIntroScene";
 
-    // ±âÁ¸ PLAY ¹öÆ° ¿¬°á À¯Áö
+    // ê¸°ì¡´ PLAY ë²„íŠ¼ ì—°ê²° ìœ ì§€
     public void GoToLobby()
     {
-        SceneManager.LoadScene(worldIntroSceneName);
+        SceneManager.LoadScene(worldIntroSceneName, LoadSceneMode.Single);
     }
 
-    // CONTROL ¹öÆ°
+    // CONTROL ë²„íŠ¼
     public void GoToControl()
     {
-        SceneManager.LoadScene(controlSceneName);
+        SceneManager.LoadScene(controlSceneName, LoadSceneMode.Single);
     }
 
-    // PLAY ¹öÆ°
+    // PLAY ë²„íŠ¼
     public void OnPlayButton()
     {
-        SceneManager.LoadScene(worldIntroSceneName);
+        SceneManager.LoadScene(worldIntroSceneName, LoadSceneMode.Single);
     }
 }

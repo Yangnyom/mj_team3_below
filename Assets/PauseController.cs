@@ -54,7 +54,7 @@ public class PauseController : MonoBehaviour
     public void GoToTitle()
     {
         Time.timeScale = 1f; // 씬 전환 전 시간을 반드시 원복해야 함
-        SceneManager.LoadScene("TitleScene");
+        SceneManager.LoadScene("TitleScene", LoadSceneMode.Single);
     }
 
     // 4. 설정 버튼 (추후 설정 창 연결)

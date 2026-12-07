@@ -1,48 +1,32 @@
 using UnityEngine;
-
 public class EnemyPatrol : MonoBehaviour
 {
-    [Header("이동 속도")]
     public float moveSpeed = 2f;
-
-    [Header("왕복 거리")]
     public float patrolDistance = 3f;
-
-    private Vector3 startPos;
-    private bool movingRight = true;
-
+    public float bobHeight = 0.45f;
+    private Vector2 startPos;
+    private Rigidbody2D rb;
     private SpriteRenderer sr;
-
-    void Start()
-    {
+    private bool flying;
+    private float elapsed;
+    private int direction = 1;
+    void Start() {
         startPos = transform.position;
+        rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
+        flying = GetComponent<EnemyBugMoving>() != null;
     }
-
-    void Update()
-    {
-        // 이동
-        if (movingRight)
-        {
-            transform.Translate(Vector2.right * moveSpeed * Time.deltaTime);
-        }
-        else
-        {
-            transform.Translate(Vector2.left * moveSpeed * Time.deltaTime);
-        }
-
-        // 방향 전환
-        if (transform.position.x >= startPos.x + patrolDistance)
-        {
-            movingRight = false;
-        }
-
-        if (transform.position.x <= startPos.x - patrolDistance)
-        {
-            movingRight = true;
-        }
-
-        // 이동 방향 바라보기
-        sr.flipX = movingRight;
+    void FixedUpdate() {
+        elapsed += Time.fixedDeltaTime;
+        Vector2 pos = rb != null ? rb.position : (Vector2)transform.position;
+        float x = Mathf.Clamp(pos.x + direction * moveSpeed * Time.fixedDeltaTime, startPos.x-patrolDistance, startPos.x+patrolDistance);
+        if (x >= startPos.x+patrolDistance) direction = -1;
+        if (x <= startPos.x-patrolDistance) direction = 1;
+        if (flying) {
+            Vector2 next = new Vector2(x, startPos.y + Mathf.Sin(elapsed*2f)*bobHeight);
+            if (rb != null) rb.MovePosition(next); else transform.position = new Vector3(next.x,next.y,transform.position.z);
+        } else if (rb != null) rb.linearVelocity = new Vector2(direction*moveSpeed,rb.linearVelocity.y);
+        else transform.position = new Vector3(x,transform.position.y,transform.position.z);
+        if (sr != null) sr.flipX = direction > 0;
     }
 }

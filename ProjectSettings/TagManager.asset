@@ -6,6 +6,7 @@ TagManager:
   tags:
   - BlockedArea
   - Enemy
+  - Obstacle
   layers:
   - Default
   - TransparentFX

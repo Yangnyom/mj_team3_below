@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 629d8c822d0640c6b1b67d42c33afd31
+TextureImporter:
+  serializedVersion: 13
+  textureType: 8
+  spriteMode: 1
+  spritePixelsToUnits: 64
+  alphaIsTransparency: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+  textureCompression: 0

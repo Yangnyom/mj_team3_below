@@ -154,7 +154,7 @@ public class WorldIntroController : MonoBehaviour
         else
         {
             // 마지막 장면 종료 후 로비로 이동
-            SceneManager.LoadScene("Lobby");
+            SceneManager.LoadScene("Lobby", LoadSceneMode.Single);
         }
     }
 }

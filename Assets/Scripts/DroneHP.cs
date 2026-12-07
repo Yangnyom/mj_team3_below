@@ -20,6 +20,7 @@ public class DroneHP : MonoBehaviour
     private int hp;
     private float nextHit;
     private bool isGameOver = false;
+    public bool IsGameOver => isGameOver;
 
     void Start()
     {

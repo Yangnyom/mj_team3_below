@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: fd477627a96b9114caa349cb04ab256b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4844918570578256894
+    second: drone-shot-03-impact_0
+  - first:
+      213: -3084092150154530841
+    second: drone-shot-03-impact_1
+  - first:
+      213: -68011014903261951
+    second: drone-shot-03-impact_2
+  - first:
+      213: 3792323194312066103
+    second: drone-shot-03-impact_3
+  - first:
+      213: 7474234986447860332
+    second: drone-shot-03-impact_4
+  - first:
+      213: -4079850831709318367
+    second: drone-shot-03-impact_5
+  - first:
+      213: 624353803044626859
+    second: drone-shot-03-impact_6
+  - first:
+      213: -7653146934829568569
+    second: drone-shot-03-impact_7
+  - first:
+      213: -8082920371034861695
+    second: drone-shot-03-impact_8
+  - first:
+      213: -7975287728961988021
+    second: drone-shot-03-impact_9
+  - first:
+      213: 5180017085843196526
+    second: drone-shot-03-impact_10
+  - first:
+      213: 6051465110150489749
+    second: drone-shot-03-impact_11
+  - first:
+      213: 930232995566775007
+    second: drone-shot-03-impact_12
+  - first:
+      213: 3704314170814138635
+    second: drone-shot-03-impact_13
+  - first:
+      213: -8031827084755948485
+    second: drone-shot-03-impact_14
+  - first:
+      213: 2704762314946943506
+    second: drone-shot-03-impact_15
+  - first:
+      213: -6764648274014703492
+    second: drone-shot-03-impact_16
+  - first:
+      213: 2782108232077221758
+    second: drone-shot-03-impact_17
+  - first:
+      213: 1038565811469967523
+    second: drone-shot-03-impact_18
+  - first:
+      213: 8721676632264076832
+    second: drone-shot-03-impact_19
+  - first:
+      213: 606043667970169241
+    second: drone-shot-03-impact_20
+  - first:
+      213: 8683435143806765288
+    second: drone-shot-03-impact_21
+  - first:
+      213: 2348646962758940565
+    second: drone-shot-03-impact_22
+  - first:
+      213: 1809759681683023881
+    second: drone-shot-03-impact_23
+  - first:
+      213: 4299278363331034835
+    second: drone-shot-03-impact_24
+  - first:
+      213: -2172956297673912064
+    second: drone-shot-03-impact_25
+  - first:
+      213: -7994880174731393487
+    second: drone-shot-03-impact_26
+  - first:
+      213: 598631166061426824
+    second: drone-shot-03-impact_27
+  - first:
+      213: -3571443754013576878
+    second: drone-shot-03-impact_28
+  - first:
+      213: 8932021290365546156
+    second: drone-shot-03-impact_29
+  - first:
+      213: 3593084112395121777
+    second: drone-shot-03-impact_30
+  - first:
+      213: -3846534965440680830
+    second: drone-shot-03-impact_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: drone-shot-03-impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 123
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c5df2ca3463ccb0800000000000000
+      internalID: -4844918570578256894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 364
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efe777978a1335d0800000000000000
+      internalID: -3084092150154530841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_2
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 364
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10590ef97506e0ff0800000000000000
+      internalID: -68011014903261951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_3
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 359
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73402764ad901a430800000000000000
+      internalID: 3792323194312066103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_4
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 328
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c627507be11d9b760800000000000000
+      internalID: 7474234986447860332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_5
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 368
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1235267d8457167c0800000000000000
+      internalID: -4079850831709318367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_6
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 328
+        width: 75
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1a3a4d9762aa800800000000000000
+      internalID: 624353803044626859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_7
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 328
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd2d9f296f8ac590800000000000000
+      internalID: -7653146934829568569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_8
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 320
+        width: 50
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fc2b86fb2b3df80800000000000000
+      internalID: -8082920371034861695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_9
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 366
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a50bdb016125190800000000000000
+      internalID: -7975287728961988021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_10
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 350
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a432c381e13e740800000000000000
+      internalID: 5180017085843196526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 328
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596a035a47f1bf350800000000000000
+      internalID: 6051465110150489749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_12
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 340
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdaea1b1bf9d8ec00800000000000000
+      internalID: 930232995566775007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_13
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 320
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0982dfac1e586330800000000000000
+      internalID: 3704314170814138635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_14
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 340
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ca2c322d7398090800000000000000
+      internalID: -8031827084755948485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_15
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 314
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a9648befe398520800000000000000
+      internalID: 2704762314946943506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_16
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 330
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70f4e44c342f12a0800000000000000
+      internalID: -6764648274014703492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_17
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 248
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f17a362b80c9620800000000000000
+      internalID: 2782108232077221758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_18
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 0
+        width: 281
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0688c5a1ab96e00800000000000000
+      internalID: 1038565811469967523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_19
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 310
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02eece700be990970800000000000000
+      internalID: 8721676632264076832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_20
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 155
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9999cbb4189196800800000000000000
+      internalID: 606043667970169241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_21
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 29
+        width: 100
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8ceb8a142c18870800000000000000
+      internalID: 8683435143806765288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597fb0e08f1189020800000000000000
+      internalID: 2348646962758940565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9086a8b87de8d1910800000000000000
+      internalID: 1809759681683023881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 91
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de7ed494ea1aab30800000000000000
+      internalID: 4299278363331034835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_25
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 81
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001d2b492cb18d1e0800000000000000
+      internalID: -2172956297673912064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 27
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136825bf6da7c0190800000000000000
+      internalID: -7994880174731393487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_27
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 31
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888b194bfd3ce4800800000000000000
+      internalID: 598631166061426824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_28
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 17
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251bbbaf3deaf6ec0800000000000000
+      internalID: -3571443754013576878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_29
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 0
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caee67a2a0ae4fb70800000000000000
+      internalID: 8932021290365546156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_30
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 7
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174396796f23dd130800000000000000
+      internalID: 3593084112395121777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drone-shot-03-impact_31
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 0
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ce9c824dc5e9ac0800000000000000
+      internalID: -3846534965440680830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      drone-shot-03-impact_0: -4844918570578256894
+      drone-shot-03-impact_1: -3084092150154530841
+      drone-shot-03-impact_10: 5180017085843196526
+      drone-shot-03-impact_11: 6051465110150489749
+      drone-shot-03-impact_12: 930232995566775007
+      drone-shot-03-impact_13: 3704314170814138635
+      drone-shot-03-impact_14: -8031827084755948485
+      drone-shot-03-impact_15: 2704762314946943506
+      drone-shot-03-impact_16: -6764648274014703492
+      drone-shot-03-impact_17: 2782108232077221758
+      drone-shot-03-impact_18: 1038565811469967523
+      drone-shot-03-impact_19: 8721676632264076832
+      drone-shot-03-impact_2: -68011014903261951
+      drone-shot-03-impact_20: 606043667970169241
+      drone-shot-03-impact_21: 8683435143806765288
+      drone-shot-03-impact_22: 2348646962758940565
+      drone-shot-03-impact_23: 1809759681683023881
+      drone-shot-03-impact_24: 4299278363331034835
+      drone-shot-03-impact_25: -2172956297673912064
+      drone-shot-03-impact_26: -7994880174731393487
+      drone-shot-03-impact_27: 598631166061426824
+      drone-shot-03-impact_28: -3571443754013576878
+      drone-shot-03-impact_29: 8932021290365546156
+      drone-shot-03-impact_3: 3792323194312066103
+      drone-shot-03-impact_30: 3593084112395121777
+      drone-shot-03-impact_31: -3846534965440680830
+      drone-shot-03-impact_4: 7474234986447860332
+      drone-shot-03-impact_5: -4079850831709318367
+      drone-shot-03-impact_6: 624353803044626859
+      drone-shot-03-impact_7: -7653146934829568569
+      drone-shot-03-impact_8: -8082920371034861695
+      drone-shot-03-impact_9: -7975287728961988021
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

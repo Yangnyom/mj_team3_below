@@ -21,6 +21,7 @@ public class PauseMenuController : MonoBehaviour
 
     void Update()
     {
+        if (Time.timeScale == 0f && !isPaused) return;
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (isPaused)
@@ -53,6 +54,6 @@ public class PauseMenuController : MonoBehaviour
         Time.timeScale = 1f;
 
         string targetScene = string.IsNullOrWhiteSpace(titleSceneName) ? "TitleScene" : titleSceneName;
-        SceneManager.LoadScene(targetScene);
+        SceneManager.LoadScene(targetScene, LoadSceneMode.Single);
     }
 }
