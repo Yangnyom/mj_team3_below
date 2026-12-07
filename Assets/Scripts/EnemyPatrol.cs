@@ -25,7 +25,7 @@ public class EnemyPatrol : MonoBehaviour
         if (flying) {
             Vector2 next = new Vector2(x, startPos.y + Mathf.Sin(elapsed*2f)*bobHeight);
             if (rb != null) rb.MovePosition(next); else transform.position = new Vector3(next.x,next.y,transform.position.z);
-        } else if (rb != null) { if (gameObject.name.StartsWith("Summit ")) rb.MovePosition(new Vector2(x, pos.y + rb.linearVelocity.y * Time.fixedDeltaTime)); else rb.linearVelocity = new Vector2(direction*moveSpeed,rb.linearVelocity.y); }
+        } else if (rb != null) rb.linearVelocity = new Vector2(direction*moveSpeed,rb.linearVelocity.y);
         else transform.position = new Vector3(x,transform.position.y,transform.position.z);
         if (sr != null) sr.flipX = direction > 0;
     }

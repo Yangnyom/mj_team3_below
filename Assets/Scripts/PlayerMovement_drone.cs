@@ -199,7 +199,7 @@ public class PlayerMovement_drone : MonoBehaviour
             pos.x = minX;
 
         if (ReachedSummit && pos.x > -16f) pos.x = -16f;
-        // Summit ground contact is handled by the platform collider, not a fixed height clamp.
+        if (ReachedSummit && pos.y < 26.15f) pos.y = 26.15f;
         if (pos.y > maxY)
             pos.y = maxY;
 
@@ -242,7 +242,7 @@ public class PlayerMovement_drone : MonoBehaviour
                 transform.position = Vector3.MoveTowards(transform.position,target,10f*Time.deltaTime); yield return null;
             }
         }
-        minX = -57f; maxY = 39f; ReachedSummit = true;
+        minX = -57f; maxY = 37f; ReachedSummit = true;
         rb.position = transform.position; rb.simulated = true; climbing = false;
     }
 
