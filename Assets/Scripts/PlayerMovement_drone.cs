@@ -130,7 +130,7 @@ public class PlayerMovement_drone : MonoBehaviour
             }
             var decor = GameObject.Find("objects");
             if (decor != null) {
-                foreach(var c in decor.GetComponentsInChildren<Collider2D>(true)) c.enabled = false;
+                //foreach(var c in decor.GetComponentsInChildren<Collider2D>(true)) c.enabled = false;
                 foreach(var r in decor.GetComponentsInChildren<SpriteRenderer>(true)) { r.sortingLayerID = 0; r.sortingOrder = -10; }
             }
         }
@@ -225,7 +225,13 @@ public class PlayerMovement_drone : MonoBehaviour
     IEnumerator UpgradeNotice() {
         isShowingMessage = true;
         var label = warningText.GetComponent<TMP_Text>();
-        if (label != null) label.text = "Drone power upgraded! Return to the cliff.";
+        
+
+        if (label != null)
+{
+    label.text =  "Return to the cliff.";
+    label.color = Color.green;
+}
         warningText.SetActive(true); yield return new WaitForSeconds(3f);
         warningText.SetActive(false); isShowingMessage = false;
     }
@@ -259,11 +265,13 @@ public class PlayerMovement_drone : MonoBehaviour
         {
             if (GameManager.hasBattery)
             {
-                textComponent.text = "Press E to climb the cliff";
+            textComponent.text = "Press E";
+            textComponent.color = Color.green;
             }
-            else
+        else
             {
-                textComponent.text = "You cannot climb the cliff now";
+            textComponent.text = "Need battery";
+            textComponent.color = Color.red;
             }
         }
 

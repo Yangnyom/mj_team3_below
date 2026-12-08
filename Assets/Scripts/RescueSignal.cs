@@ -115,7 +115,7 @@ public class RescueSignal : MonoBehaviour
             child.transform.SetParent(transform, false);
 
             child.transform.localPosition =
-                new Vector3(0, GroundY() - transform.position.y, 0);
+                new Vector3(0, GroundY() - transform.position.y - 1f, 0);
 
             child.transform.localScale = Vector3.one * scale;
 
@@ -126,9 +126,11 @@ public class RescueSignal : MonoBehaviour
             sr.enabled = false;
         }
 
-        Barrier("Summit_Rubble_1", "LowBarrier", -23f, 4.5f, 6.0f);
-        Barrier("Summit_Rubble_2", "HighBarrier", -33f, 8.5f, 6.0f);
-        Barrier("Summit_Rubble_3", "LowBarrier", -43f, 5.4f, 6.0f);
+        float radioX = transform.position.x;
+
+Barrier("Summit_Rubble_1", "LowBarrier", radioX + 8f, 4.5f, 6.0f);
+Barrier("Summit_Rubble_2", "HighBarrier", radioX - 8f, 8.5f, 6.0f);
+Barrier("Summit_Rubble_3", "LowBarrier", radioX - 18f, 5.4f, 6.0f);
 
         Spawn("Zyra", -28f, 26.6f);
         Spawn("Voidgrub", -38f, 35.5f);
@@ -174,7 +176,7 @@ public class RescueSignal : MonoBehaviour
 
         var go = new GameObject(name + " New");
 
-        go.transform.position = new Vector3(x, GroundY(), -1);
+        go.transform.position = new Vector3(x, GroundY() - 1f, -1);
 
         var r = go.AddComponent<SpriteRenderer>();
 
@@ -199,13 +201,10 @@ public class RescueSignal : MonoBehaviour
 
             Color32[] pixels = null;
 
-            try
-            {
-                pixels = tex.GetPixels32();
-            }
-            catch (UnityException)
-            {
-            }
+            if (tex.isReadable)
+{
+    pixels = tex.GetPixels32();
+}
 
             var points =
                 new System.Collections.Generic.List<Vector2>();
@@ -255,7 +254,7 @@ public class RescueSignal : MonoBehaviour
                     {
                         bool found = false;
 
-                        // CS0136 ¿À·ù ¼öÁ¤: x¸¦ pixelX·Î º¯°æ
+                        // CS0136 ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½: xï¿½ï¿½ pixelXï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
                         for (int pixelX = x0; pixelX < x1; pixelX++)
                         {
                             if (pixels[y * tex.width + pixelX].a > 128)
@@ -290,7 +289,7 @@ public class RescueSignal : MonoBehaviour
                 }
             }
 
-            var c = go.AddComponent<PolygonCollider2D>();
+            /*var c = go.AddComponent<PolygonCollider2D>();
 
             c.pathCount = 1;
             c.SetPath(0, points.ToArray());
@@ -301,7 +300,7 @@ public class RescueSignal : MonoBehaviour
             material.friction = 0;
             material.bounciness = 0;
 
-            c.sharedMaterial = material;
+            c.sharedMaterial = material;*/
         }
     }
 
@@ -384,17 +383,19 @@ public class RescueSignal : MonoBehaviour
         if (sending || Time.timeScale == 0)
             return;
 
-        bool near = player.ReachedSummit &&
-            Vector2.Distance(
-                player.transform.position,
-                transform.position
-            ) < 3.5f;
+        bool near =
+    Vector2.Distance(
+        player.transform.position,
+        transform.position
+    ) < 3.5f;
 
         prompt.gameObject.SetActive(near);
 
         if (near)
         {
             prompt.text = "Press E to send distress signal";
+            prompt.color = Color.green;
+            
 
             if (Keyboard.current != null &&
                 Keyboard.current.eKey.wasPressedThisFrame)
@@ -402,7 +403,31 @@ public class RescueSignal : MonoBehaviour
                 StartCoroutine(Send());
             }
         }
+
+        if (Keyboard.current != null &&
+        Keyboard.current.eKey.wasPressedThisFrame)
+    {
+        Debug.Log("RescueSignal: E pressed");
+
+        if (player != null)
+        {
+            Debug.Log("ReachedSummit: " + player.ReachedSummit);
+            Debug.Log("Distance: " +
+                Vector2.Distance(
+                    player.transform.position,
+                    transform.position
+                ));
+        }
+        else
+        {
+            Debug.LogError("Player not found");
+        }
     }
+
+    }
+
+
+    
 
     IEnumerator Send()
     {
@@ -424,6 +449,7 @@ public class RescueSignal : MonoBehaviour
 
             prompt.text = "Transmitting... " +
                 Mathf.FloorToInt(t / 3 * 100) + "%";
+                prompt.color = Color.green;
 
             yield return null;
         }
